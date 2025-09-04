@@ -1,1 +1,24 @@
-i love coding
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alx-practice</title>
+</head>
+<body>
+    <h1>Welcome to ALX Practice</h1>
+    <p>This is a simple HTML page for my study practice.</p>
+    <p>this is the beginning of my front-end development journey" 
+    <p>this is the beginning of my front-end development journey" 
+        
+    <ul>
+        <li>Learning HTML basics</li>
+        <li>Understanding structure</li>
+        <li>Building projects step by step</li>
+    </ul>
+
+    <footer>
+        <p>Created by Martin Mugo ✨</p>
+    </footer>
+</body>
+</html>
